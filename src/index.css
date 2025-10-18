@@ -1,0 +1,28 @@
+/* src/index.css */
+@import "tailwindcss";
+
+@theme {
+  /* Konfigurasi Warna */
+  --color-bg: #fbfbfd;
+  --color-muted: #6b7280;
+  --color-card: #ffffff;
+  --color-accent: #d4af37;  /* gold */
+  --color-accent-2: #b78a2f;
+
+  /* Konfigurasi Font */
+  --font-inter: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* Gaya Dasar Global */
+html {
+  scroll-behavior: smooth;
+}
+body {
+  @apply font-inter bg-bg text-slate-900 antialiased;
+}
+.horizontal-track::-webkit-scrollbar {
+  height: 8px;
+}
+.horizontal-track::-webkit-scrollbar-thumb {
+  @apply bg-slate-900/10 rounded-full;
+}
