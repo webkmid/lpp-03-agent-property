@@ -1,7 +1,7 @@
 // src/components/Team.tsx
 import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
 import { useTiltEffect } from '../hooks/useTiltEffect';
-import { ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 const teamMembers = [
   { name: 'Marina Hartono', role: 'Senior Consultant', specialty: 'Spesialis properti premium & investasi.', image: 'https://images.unsplash.com/photo-1603415526960-f7e0328c63b1?q=80&w=400&auto=format&fit=crop' },
